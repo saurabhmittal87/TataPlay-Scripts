@@ -14,35 +14,35 @@ public class UpdateReleaseBranchWithJarsProduction {
     private static final List<String> dependencies = new ArrayList<>();
     private static final Set<Application> impactedApplications = new HashSet<>();
     private static final Environment environment = Environment.PRODUCTION;
-    private static final String RELEASE_BRANCH_NAME = "release-17-11-2026-E";
+    private static final String RELEASE_BRANCH_NAME = "release-01-12-2026-E";
     private static final List<String> applicationsToConsider = null;
     private static final Map<String, List<String>> prohibitedApplicationsToUpdate = Map.of("androidStick-thirdParty",
             List.of("rest-api"), "common-event-domains", Arrays.asList("event-listener", "event-processor"),
             "tatasky-sms-connector", List.of("cms-ui"), "mm-domains", List.of("clean-up-utility"));
 
     static {
-//        jars.put("common-pojo", "16.9.7");
-//        jars.put("common-pojo-v2", "17.2.6");
+        jars.put("mm-domains", "8.5.3");
+        jars.put("mm-domains-v2", "10.1.5");
+        jars.put("third-party-utils", "2.8.0");
+        jars.put("third-party-utils-v2", "3.1.1");
+        jars.put("content-db-util", "8.7.8");
+        jars.put("content-db-util-v2", "9.1.4");
+        jars.put("cache", "13.6.1");
+        jars.put("cache-v2", "14.2.0");
+        jars.put("common-constants", "14.23.3");
+        jars.put("common-constants-v2", "15.3.5");
+        jars.put("common-pojo", "16.9.17");
+        jars.put("common-pojo-v2", "17.2.16");
 //        jars.put("common-sql-domains", "14.11.31");
 //        jars.put("common-sql-domains-v2", "15.4.4");
-//        jars.put("cache", "13.5.8");
-//        jars.put("cache-v2", "14.1.9");
 //        jars.put("homescreen-db-util", "10.4.19");
 //        jars.put("homescreen-db-util-v2", "11.4.0");
-        jars.put("common-constants", "14.23.1");
-        jars.put("common-constants-v2", "15.3.4");
 //        jars.put("subscriber-db-util", "7.9.14");
 //        jars.put("subscriber-db-util-v2", "8.3.20");
 //        jars.put("transaction-logger", "4.7.9");
 //        jars.put("transaction-logger-v2", "5.0.9");
 //        jars.put("pubnub-router-client", "1.5.4");
 //        jars.put("pubnub-router-client-v2", "2.0.7");
-//        jars.put("content-db-util", "8.7.7");
-//        jars.put("content-db-util-v2", "9.1.3");
-//        jars.put("third-party-utils", "2.7.16");
-//        jars.put("third-party-utils-v2", "3.1.0");
-//        jars.put("mm-domains", "8.5.2");
-//        jars.put("mm-domains-v2", "10.1.4");
 //        jars.put("common-db-tsf", "2.5.4");
 //        jars.put("common-db-tsf-v2", "4.1.8");
 //        jars.put("tatasky-sms-connector", "8.7.9");
@@ -51,7 +51,6 @@ public class UpdateReleaseBranchWithJarsProduction {
 //        jars.put("module-config-v2", "6.0.2");
 //        jars.put("common-event-domains", "1.9.9");
 //        jars.put("common-event-domains-v2", "2.0.6");
-//        jars.put("content-db-util-v2", "8.6.3");
 //        jars.put("tatasky-connector-comviva", "2.1.5");
 //        jars.put("partner-db-entities", "0.2.1");
 //        jars.put("cache-manager", "1.5.1-UAT-SNAPSHOT");
