@@ -14,27 +14,27 @@ public class UpdateReleaseBranchWithJarsProduction {
     private static final List<String> dependencies = new ArrayList<>();
     private static final Set<Application> impactedApplications = new HashSet<>();
     private static final Environment environment = Environment.PRODUCTION;
-    private static final String RELEASE_BRANCH_NAME = "release-01-12-2026-E";
+    private static final String RELEASE_BRANCH_NAME = "release-08-12-2026-E";
     private static final List<String> applicationsToConsider = null;
     private static final Map<String, List<String>> prohibitedApplicationsToUpdate = Map.of("androidStick-thirdParty",
             List.of("rest-api"), "common-event-domains", Arrays.asList("event-listener", "event-processor"),
             "tatasky-sms-connector", List.of("cms-ui"), "mm-domains", List.of("clean-up-utility"));
 
     static {
-        jars.put("mm-domains", "8.5.3");
-        jars.put("mm-domains-v2", "10.1.5");
-        jars.put("third-party-utils", "2.8.0");
-        jars.put("third-party-utils-v2", "3.1.1");
-        jars.put("content-db-util", "8.7.8");
-        jars.put("content-db-util-v2", "9.1.4");
-        jars.put("cache", "13.6.1");
-        jars.put("cache-v2", "14.2.0");
-        jars.put("common-constants", "14.23.3");
-        jars.put("common-constants-v2", "15.3.5");
-        jars.put("common-pojo", "16.9.17");
-        jars.put("common-pojo-v2", "17.2.16");
-//        jars.put("common-sql-domains", "14.11.31");
-//        jars.put("common-sql-domains-v2", "15.4.4");
+        jars.put("common-constants", "14.23.7");
+        jars.put("common-constants-v2", "15.3.9");
+        jars.put("common-pojo", "16.9.20");
+        jars.put("common-pojo-v2", "17.2.19");
+        jars.put("common-sql-domains", "14.11.41");
+        jars.put("common-sql-domains-v2", "15.4.14");
+//        jars.put("mm-domains", "8.5.3");
+//        jars.put("mm-domains-v2", "10.1.5");
+//        jars.put("third-party-utils", "2.8.0");
+//        jars.put("third-party-utils-v2", "3.1.1");
+//        jars.put("content-db-util", "8.7.8");
+//        jars.put("content-db-util-v2", "9.1.4");
+//        jars.put("cache", "13.6.2");
+//        jars.put("cache-v2", "14.2.1");
 //        jars.put("homescreen-db-util", "10.4.19");
 //        jars.put("homescreen-db-util-v2", "11.4.0");
 //        jars.put("subscriber-db-util", "7.9.14");

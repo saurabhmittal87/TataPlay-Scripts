@@ -21,16 +21,16 @@ public class UpdateBranchWithJarsUAT {
             "tatasky-sms-connector", List.of("cms-ui"), "mm-domains", List.of("clean-up-utility"));
 
     static {
-        jars.put("cache", "3.8.2-UAT-SNAPSHOT");
-        jars.put("cache-v2", "14.1.26-UAT-SNAPSHOT");
-        jars.put("homescreen-db-util", "9.15.55-UAT-SNAPSHOT");
-        jars.put("homescreen-db-util-v2", "10.6.17-UAT-SNAPSHOT");
-        jars.put("common-pojo", "9.3.26-UAT-SNAPSHOT");
-        jars.put("common-pojo-v2", "9.8.16-UAT-SNAPSHOT");
-        jars.put("common-sql-domains", "8.0.8-UAT-SNAPSHOT");
-        jars.put("common-sql-domains-v2", "8.6.44-UAT-SNAPSHOT");
-        jars.put("common-constants", "6.2.33-UAT-SNAPSHOT");
-        jars.put("common-constants-v2", "6.4.34-UAT-SNAPSHOT");
+//        jars.put("cache", "3.8.2-UAT-SNAPSHOT");
+//        jars.put("cache-v2", "14.1.26-UAT-SNAPSHOT");
+//        jars.put("homescreen-db-util", "9.15.55-UAT-SNAPSHOT");
+//        jars.put("homescreen-db-util-v2", "10.6.17-UAT-SNAPSHOT");
+//        jars.put("common-pojo", "9.3.26-UAT-SNAPSHOT");
+//        jars.put("common-pojo-v2", "9.8.16-UAT-SNAPSHOT");
+//        jars.put("common-sql-domains", "8.0.8-UAT-SNAPSHOT");
+//        jars.put("common-sql-domains-v2", "8.6.44-UAT-SNAPSHOT");
+//        jars.put("common-constants", "6.2.33-UAT-SNAPSHOT");
+//        jars.put("common-constants-v2", "6.4.34-UAT-SNAPSHOT");
 //        jars.put("content-db-util", "4.4.6-UAT-SNAPSHOT");
 //        jars.put("content-db-util-v2", "5.1.4-UAT-SNAPSHOT");
 //        jars.put("mm-domains", "3.9.1-UAT-SNAPSHOT");
@@ -39,7 +39,7 @@ public class UpdateBranchWithJarsUAT {
 //        jars.put("third-party-utils-v2", "1.0.7-UAT-SNAPSHOT");
 //        jars.put("common-event-domains", "8.6.7-UAT-SNAPSHOT);
 //        jars.put("common-event-domains-v2", "1.0.5-UAT-SNAPSHOT");
-//        jars.put("subscriber-db-util", "9.6.2-UAT-SNAPSHOT");
+        jars.put("subscriber-db-util", "9.7.39-UAT-SNAPSHOT");
 //        jars.put("subscriber-db-util-v2", "10.0.17-UAT-SNAPSHOT");
 //        jars.put("common-db-tsf", "5.4.4-UAT-SNAPSHOT");
 //        jars.put("common-db-tsf-v2", "6.0.7-UAT-SNAPSHOT");
