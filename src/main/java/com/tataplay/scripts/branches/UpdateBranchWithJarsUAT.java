@@ -21,10 +21,11 @@ public class UpdateBranchWithJarsUAT {
             "tatasky-sms-connector", List.of("cms-ui"), "mm-domains", List.of("clean-up-utility"));
 
     static {
-        jars.put("common-constants", "6.2.39-UAT-SNAPSHOT");
-        jars.put("common-constants-v2", "6.4.39-UAT-SNAPSHOT");
-        jars.put("homescreen-db-util", "9.15.64-UAT-SNAPSHOT");
-        jars.put("homescreen-db-util-v2", "10.6.26-UAT-SNAPSHOT");
+        jars.put("rail-cache", "1.0.8-UAT-SNAPSHOT");
+//        jars.put("common-constants", "6.2.39-UAT-SNAPSHOT");
+//        jars.put("common-constants-v2", "6.4.39-UAT-SNAPSHOT");
+//        jars.put("homescreen-db-util", "9.15.64-UAT-SNAPSHOT");
+//        jars.put("homescreen-db-util-v2", "10.6.26-UAT-SNAPSHOT");
 //        jars.put("cache", "3.8.2-UAT-SNAPSHOT");
 //        jars.put("cache-v2", "14.1.26-UAT-SNAPSHOT");
 //        jars.put("common-pojo", "9.3.26-UAT-SNAPSHOT");
