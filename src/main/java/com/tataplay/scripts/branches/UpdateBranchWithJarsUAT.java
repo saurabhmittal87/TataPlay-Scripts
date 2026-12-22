@@ -21,17 +21,18 @@ public class UpdateBranchWithJarsUAT {
             "tatasky-sms-connector", List.of("cms-ui"), "mm-domains", List.of("clean-up-utility"));
 
     static {
-        jars.put("rail-cache", "1.0.8-UAT-SNAPSHOT");
+        jars.put("cache", "3.8.9-UAT-SNAPSHOT");
+        jars.put("cache-v2", "14.1.31-UAT-SNAPSHOT");
+        jars.put("common-pojo", "9.3.35-UAT-SNAPSHOT");
+        jars.put("common-pojo-v2", "9.8.26-UAT-SNAPSHOT");
+        jars.put("common-sql-domains", "8.0.14-UAT-SNAPSHOT");
+        jars.put("common-sql-domains-v2", "8.6.55-UAT-SNAPSHOT");
+        jars.put("homescreen-db-util", "9.15.68-UAT-SNAPSHOT");
+        jars.put("homescreen-db-util-v2", "10.6.31-UAT-SNAPSHOT");
+//        jars.put("content-cache", "1.0.8-UAT-SNAPSHOT");
+//        jars.put("rail-cache", "1.0.8-UAT-SNAPSHOT");
 //        jars.put("common-constants", "6.2.39-UAT-SNAPSHOT");
 //        jars.put("common-constants-v2", "6.4.39-UAT-SNAPSHOT");
-//        jars.put("homescreen-db-util", "9.15.64-UAT-SNAPSHOT");
-//        jars.put("homescreen-db-util-v2", "10.6.26-UAT-SNAPSHOT");
-//        jars.put("cache", "3.8.2-UAT-SNAPSHOT");
-//        jars.put("cache-v2", "14.1.26-UAT-SNAPSHOT");
-//        jars.put("common-pojo", "9.3.26-UAT-SNAPSHOT");
-//        jars.put("common-pojo-v2", "9.8.16-UAT-SNAPSHOT");
-//        jars.put("common-sql-domains", "8.0.8-UAT-SNAPSHOT");
-//        jars.put("common-sql-domains-v2", "8.6.44-UAT-SNAPSHOT");
 //        jars.put("content-db-util", "4.4.6-UAT-SNAPSHOT");
 //        jars.put("content-db-util-v2", "5.1.4-UAT-SNAPSHOT");
 //        jars.put("mm-domains", "3.9.1-UAT-SNAPSHOT");
