@@ -21,18 +21,18 @@ public class UpdateReleaseBranchWithJarsProduction {
             "tatasky-sms-connector", List.of("cms-ui"), "mm-domains", List.of("clean-up-utility"));
 
     static {
-        jars.put("cache", "13.6.6");
-        jars.put("cache-v2", "14.2.6");
-        jars.put("homescreen-db-util", "10.4.28");
-        jars.put("homescreen-db-util-v2", "11.4.8");
+//        jars.put("cache", "13.6.6");
+//        jars.put("cache-v2", "14.2.6");
+//        jars.put("homescreen-db-util", "10.4.28");
+//        jars.put("homescreen-db-util-v2", "11.4.8");
 //        jars.put("subscriber-db-util", "7.9.21");
 //        jars.put("subscriber-db-util-v2", "8.3.30");
 //        jars.put("common-constants", "14.23.7");
 //        jars.put("common-constants-v2", "15.3.9");
 //        jars.put("common-pojo", "16.9.20");
 //        jars.put("common-pojo-v2", "17.2.19");
-//        jars.put("common-sql-domains", "14.11.41");
-//        jars.put("common-sql-domains-v2", "15.4.14");
+        jars.put("common-sql-domains", "14.11.42");
+        jars.put("common-sql-domains-v2", "15.4.15");
 //        jars.put("mm-domains", "8.5.3");
 //        jars.put("mm-domains-v2", "10.1.5");
 //        jars.put("third-party-utils", "2.8.0");
